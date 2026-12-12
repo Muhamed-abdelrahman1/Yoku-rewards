@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards – Yoku Rewards</title><link rel="stylesheet" href="style.css"></head><body>
+<!-- Page owner: Omar Bassem (14004752) -->
+<header><div class="container bar"><a class="logo" href="index.html">☕ Yoku Rewards</a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="cart.html">Cart<span class="badge" id="cartBadge" style="display:none">0</span></a></li>
+<li><a href="rewards.html" class="active">Rewards</a></li>
+</ul></nav></div></header>
+<main><div class="container">
+<h1>My rewards</h1><p class="lead">Every 4 paid drinks, the 5th is free.</p>
+<div class="two"><section class="card" style="text-align:center"><h2 style="margin-top:0">Yoku Coffee Card</h2>
+<div class="stamps" id="stamps"></div><p id="status" class="lead"></p>
+<button class="btn ghost" id="redeem" hidden>Redeem free drink</button></section>
+<section class="card"><h2 style="margin-top:0">Add a stamp</h2><p class="lead">Scan the QR on your cup, or type the code from your order.</p>
+<label for="code" style="position:absolute;left:-9999px">Stamp code</label>
+<input id="code" placeholder="YOKU-1234" autocomplete="off"><button class="btn" id="add" style="width:100%;margin-top:10px">Add stamp</button>
+<div id="feedback" style="margin-top:12px"></div></section></div>
+</div></main>
+<footer><div class="container">Yoku Rewards · BINF 301 · Loyalty Stamps page by: Omar Bassem (14004752)</div></footer>
+<script src="common.js"></script><script src="rewards.js"></script></body></html>
